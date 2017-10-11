@@ -71,10 +71,10 @@ Returns a unmodifiable view of the intersection of the given Sets.
    * _isEqualSet(Collection<?> set1, Collection<?> set2)_
       Tests two sets for equality as per the equals() contract in Set.equals(java.lang.Object).
 
-* **Not To Test:**  complex functionality not intrinsic to set theory or programming with sets
    * _EmptyIfNull(Set<T> set)_
 Returns an immutable empty set if the argument is null, or the argument itself otherwise.
 
+* **Not To Test:**  complex functionality not intrinsic to set theory or programming with sets
    * _emptySet()_
 Get a typed empty unmodifiable Set.
 
