@@ -46,20 +46,20 @@ For this project deliverable, the following items from the *List* class will be 
 ### ListUtils class
 
 * **Methods**
-  * **Tested**
+  * **Tested** - These are common operations.
+    * emptyIfNull(List<T> list)
     * intersection(List<? extends E> list1, List<? extends E> list2)
+    * isEqualList(Collection<?> list1, Collection<?> list2)
     * partition(List<T> list, int size)
     * removeAll(Collection<E> collection, Collection<?> remove)
     * retainAll(Collection<E> collection, Collection<?> retain)
     * subtract(List<E> list1, List<? extends E> list2)
     * union(List<? extends E> list1, List<? extends E> list2)
-  * **Not Tested**
+  * **Not Tested** - These are more specific operations that are not intrinsic to lists.
     * defaultIfNull(List<T> list, List<T> defaultList)
-    * emptyIfNull(List<T> list)
     * fixedSizeList(List<E> list)
     * hashCodeForList(Collection<?> list)
     * indexOf(List<E> list, Predicate<E> predicate)
-    * isEqualList(Collection<?> list1, Collection<?> list2)
     * lazyList(List<E> list, Factory<? extends E> factory)
     * longestCommonSubsequence(CharSequence a, CharSequence b)
     * longestCommonSubsequence(List<E> a, List<E> b)
