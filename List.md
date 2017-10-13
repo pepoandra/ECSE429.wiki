@@ -1,6 +1,6 @@
 ## List
 For this project deliverable, the following items from the *List* class will be tested.
-* [The org.apache.commons.collections4.list package](https://commons.apache.org/proper/commons-collections/javadocs/api-release/org/apache/commons/collections4/list/package-summary.html)
+* [The org.apache.commons.collections4.List package](https://commons.apache.org/proper/commons-collections/javadocs/api-release/org/apache/commons/collections4/list/package-summary.html)
 * [The org.apache.commons.collections4.ListUtils class](https://commons.apache.org/proper/commons-collections/javadocs/api-release/org/apache/commons/collections4/ListUtils.htmlv)
 
 ### List package
