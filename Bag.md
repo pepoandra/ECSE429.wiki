@@ -41,7 +41,7 @@ For this project deliverable, the following items from the *Bag* class will be t
 ### BagUtils class
 
 * **Methods**
-  * **Not Tested** - Only operations on BagUtils are to create different types of Bags
+  * **Not Tested** - Only operations in BagUtils are to create different types of Bags
     * collectionBag(Bag<E> bag)
     * emptyBag()
     * emptySortedBag()
