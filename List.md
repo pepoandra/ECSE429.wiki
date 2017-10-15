@@ -15,7 +15,7 @@ For this project deliverable, the following items from the *List* class will be 
 
 
 * **Classes**
-  * **Tested** - These classes are tested as the provide several types of implementations of lists.
+  * **Tested** - These classes are tested as they provide several types of implementations of lists.
 
     * FixedSizeList<E>
     * GrowthList<E>
