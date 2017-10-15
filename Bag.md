@@ -16,17 +16,13 @@ For this project deliverable, the following items from the *Bag* class will be t
   * **Tested** - These classes are tested as the provide several types of implementations of Bags.
 
     * CollectionBag<E>
-    * CollectionSortedBag<E>
     * HashBag<E>
     * PredicateBag<E>
-    * PredicatedSortedBag<E>
     * SynchronizedBag<E>
-    * SynchronizedSortedBag<E>
     * TransformedBag<E>
-    * TransformedSortedBag<E>
     * TreeBag<E>
     * UnmodifiableBag<E>
-    * UnmodifiableSortedBag<E>
+
 
 
 
@@ -36,12 +32,18 @@ For this project deliverable, the following items from the *Bag* class will be t
       * AbstractMapBag<E>
       * AbstractMapBag.MutableInteger
       * AbstractSortedBagDecorator<E>
- 
+    * **Other classes** - Implementation is already tested on similar classes.
+      * CollectionSortedBag
+      * PredicatedSortedBag
+      * SynchronizedSortedBag
+      * TransformedSortedBag
+      * UnmodifiableSortedBag
 
+ 
 ### BagUtils class
 
 * **Methods**
-  * **Not Tested** - Only operations in BagUtils are to create different types of Bags
+  * **Not Tested** - Only operations on BagUtils are to create different types of Bags
     * collectionBag(Bag<E> bag)
     * emptyBag()
     * emptySortedBag()
