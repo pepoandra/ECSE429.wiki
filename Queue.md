@@ -16,7 +16,7 @@ For this project deliverable, the following items from the *Queue* class will be
   * int getMaxSize()
   * boolean add(E e)
   * boolean offer(E e)
-  * remove(int pos)
+  * E remove(int pos)
   * E removeAll()
   * void clear()
   * E poll(int pos)
